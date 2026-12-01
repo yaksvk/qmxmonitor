@@ -2,6 +2,8 @@
 
 An ultra-low latency Android application designed to take sound input from the QMX radio via USB-C and play it instantly on phone speakers in real-time.
 
+Click image for Youtube video:
+
 [![Watch on YouTube](https://img.youtube.com/vi/19M0sENQWLM/maxresdefault.jpg)](https://youtu.be/19M0sENQWLM)
 
 
